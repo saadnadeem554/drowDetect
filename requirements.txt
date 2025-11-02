@@ -1,0 +1,9 @@
+# Core dependencies for eye state detection
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+tensorflow>=2.13.0
+numpy>=1.24.0
+
+# Audio libraries (install at least one for alarm functionality)
+pygame>=2.5.0
+# playsound==1.2.2  # Alternative to pygame (uncomment if preferred)
